@@ -2,7 +2,14 @@
 using namespace std;
 
 int main () {
-    cout << "Hello";
+    int num1, num2;
+    cout << "Enter first number: ";
+    cin >> num1;
+    cout << "Enter second number: ";
+    cin >> num2;
+
+    cout << "Sum: " << num1 + num2 << endl;
+    cout << "Diff: " << num1 - num2 << endl;
 
     return 0;
 }
